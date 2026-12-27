@@ -64,3 +64,7 @@ Actions:
     "build/Intuos4 Driver.app/Contents/MacOS/Intuos4Driver" --probe 20
 
 The protocol facts come from the Linux kernel's `drivers/hid/wacom_wac.c` and `wacom_sys.c`, and the display pixel order from gnome-settings-daemon.
+
+## License
+
+[MIT](LICENSE)
